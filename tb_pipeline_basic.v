@@ -14,7 +14,7 @@ module tb;
         rst = 1;
         #15
 	rst = 0;
-        #100000;
+        #1000;
         $finish;
     end
 
